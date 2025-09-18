@@ -1,0 +1,14 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #eee;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+.logo {
+  font-weight: bold;
+  text-decoration: none;
+}
